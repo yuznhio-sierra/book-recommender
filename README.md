@@ -32,6 +32,7 @@ El proyecto está estructurado en cinco componentes clave:
 ├── vector-search.ipynb         # Notebook: Prototipo y pruebas de la búsqueda vectorial
 ├── tagged_description.txt      # Archivo de texto plano indexado para ChromaDB
 └── gradio-dashboard.py         # Script principal de la aplicación web (Gradio UI)
+```
 
 ## Instalación
 
