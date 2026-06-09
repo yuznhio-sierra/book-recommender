@@ -1,6 +1,7 @@
-# 📚 Semantic & Emotional Book Recommender
+# 📚 Recomendador semántico de libros.
 
 Un recomendador de libros que utiliza modelos abiertos de Hugging Face.
+
 Dataset: https://www.kaggle.com/datasets/dylanjcastillo/7k-books-with-metadata
 
 ##  Descripción
@@ -17,9 +18,10 @@ El proyecto está estructurado en cinco componentes clave:
 
 
 
-## 📂 Estructura del Proyecto
-
                       
+## Estructura del Proyecto
+
+```text
 ├── books_cleaned.csv           # Lo crea data-exploration.ipynb
 ├── books_with_categories.csv   # Lo crea text_classification.ipynb
 ├── books_with_emotions.csv     # Lo crea sentiment-analysis.ipynb
